@@ -1,0 +1,15 @@
+{
+  "commonCancel": "取消",
+  "commonConfirm": "确认",
+  "commonClose": "关闭",
+  "commonContinue": "继续",
+  "selectVideoPrompt": "请选择视频",
+  "sourceTitle": "选择视频来源",
+  "myVideos": "我的视频",
+  "selectVideo": "选择视频",
+  "mediaLink": "媒体链接",
+  "lanTransfer": "局域网传输",
+  "inputVideoLink": "输入视频链接",
+  "inputFullLinkPrompt": "请输入完整链接",
+  "uploadSuccessful": "上传成功!"
+}

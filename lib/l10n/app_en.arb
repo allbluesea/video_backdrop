@@ -1,0 +1,15 @@
+{
+  "commonCancel": "Cancel",
+  "commonConfirm": "Confirm",
+  "commonClose": "Close",
+  "commonContinue": "Continue",
+  "selectVideoPrompt": "Please select a video",
+  "sourceTitle": "Select video source",
+  "myVideos": "My videos",
+  "selectVideo": "Select video",
+  "mediaLink": "Media link",
+  "lanTransfer": "LAN transfer",
+  "inputVideoLink": "Input video link",
+  "inputFullLinkPrompt": "Please enter the full link",
+  "uploadSuccessful": "Upload successful!"
+}
